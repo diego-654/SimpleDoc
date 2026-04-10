@@ -1,1 +1,3 @@
-"# SimpleDoc" 
+# simple_docs
+
+A new Flutter project.
