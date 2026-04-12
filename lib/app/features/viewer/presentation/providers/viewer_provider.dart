@@ -48,9 +48,9 @@ class ViewerNotifier extends StateNotifier<ViewerState> {
   }
 
   //cargar archivo
-  Future<ViewerFile> uploadFile() async {
+  // Future<ViewerFile> uploadFile() async {
     
-  }
+  // }
 }
 
 class ViewerState {
